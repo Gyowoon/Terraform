@@ -1,0 +1,7 @@
+*.tfvars
+*.tfstate
+.gitignoreDir/
+.git/
+.terraform/
+*.hcl
+*.backup
